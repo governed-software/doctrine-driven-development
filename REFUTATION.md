@@ -5,9 +5,12 @@
 > [`REFUTATION.md.asc`](REFUTATION.md.asc) is the detached signature; the key is the one that
 > promulgates every release — `gpg --locate-keys rodrigo@teamx.agency`.
 >
-> The timestamp tokens read **2026-07-28T02:33Z**, which is the same moment: every date in this file
+> The first timestamp tokens read **2026-07-28T02:33Z**, which is the same moment: every date in this file
 > is local, every token is UTC, and the six-hour offset is the whole of the difference. All deadlines
 > below are dates in that same local zone.
+>
+> **Amended 2026-12-25, with 0 external reports received.** Ten reports with no ratifying outcome and fewer
+> than eight negative ones reached none of the three verdicts. The first text and its tokens stay in git.
 
 The [constitution](constitution.md) commits to this in one line: *the methodology applies to itself; if
 a claim cannot be refuted, it is not doctrine.* That line has been true of everything D³ asks of a
@@ -40,8 +43,8 @@ do not count toward this threshold — they are a weaker datapoint and the ledge
 On **2027-07-27**, twelve months after the evidence channel opened, exactly one of three verdicts is
 published in `EVIDENCE.md`. Which one it is follows from the count, not from an argument made that day.
 
-**1 · The attempt is refuted.** ≥ 10 honest reports, of which ≥ 8 say *nothing changed* or *it got in
-the way*, and none report either ratifying outcome.
+**1 · The attempt is refuted.** ≥ 10 honest reports, and none report either ratifying outcome. A report
+of *something else* does not ratify; it is counted here and published in the reporter's own words.
 
 The doctrine survives this — once. It survives only if a **materially distinct** second attempt is
 published within the following twelve months. If no second attempt is made by **2028-07-27**, the
